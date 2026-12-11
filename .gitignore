@@ -1,0 +1,11 @@
+﻿.idea/
+.pytest_cache/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+soc-copilot-lab/data/
+soc-copilot-lab/demo/
+soc-copilot-lab/reports/
+soc-copilot-lab/mcp-servers/
+soc-copilot-lab/tests/
+~$*

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./data/**)",
+      "Read(./demo/**)",
+      "Write(./reports/**)",
+      "mcp__log-search__search_logs",
+      "mcp__threat-intel__lookup_cve",
+      "mcp__threat-intel__enrich_ioc",
+      "mcp__threat-intel__check_hash_reputation"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(~/.ssh/**)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "WebFetch"
+    ]
+  }
+}

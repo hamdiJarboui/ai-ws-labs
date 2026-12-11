@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "threat-intel": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--with", "mcp[cli]", "mcp-servers/threat_intel_mcp.py"],
+      "env": {
+        "TI_LIVE": "${TI_LIVE:-0}"
+      }
+    },
+    "log-search": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--with", "mcp[cli]", "mcp-servers/log_search_mcp.py"]
+    }
+  }
+}
